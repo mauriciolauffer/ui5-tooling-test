@@ -11,7 +11,7 @@
     "@openui5/themelib_sap_belize": "^1.56.4"
   },
   "devDependencies": {
-    "eslint": "^5.1.0"
+    "eslint": "^10.17.0"
   },
   "scripts": {
     "start": "ui5 serve",
